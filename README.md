@@ -3,6 +3,12 @@
 <p align="center">Building AI applications, data platforms, and reproducible experiments.<br/>From customer workflows to tested code, measurable results, and documented releases.</p>
 
 <p align="center">
+  <a href="https://krishna-theja-nooka.github.io"><img alt="Portfolio with project demos" src="https://img.shields.io/badge/Portfolio_and_demos-C3F069?style=for-the-badge&labelColor=0D1117"/></a>
+  <a href="https://www.linkedin.com/in/krishna-theja-nooka-874352209/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a>
+  <a href="mailto:nookareddy.6@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-334155?style=for-the-badge"/></a>
+</p>
+
+<p align="center">
   <a href="#featured-projects">Explore projects</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#research-and-results">Research &amp; results</a>
@@ -88,14 +94,70 @@ Tools across my development workflow and portfolio. Each project documents its o
 
 ## Featured projects
 
-| Project | Engineering focus | Explore |
-| :--- | :--- | :--- |
-| **Fleet Intelligence Copilot** | Fleet operations workflow with policy citations, structured analytics, approval gates, and audit trails. | [Repository](https://github.com/krishna-theja-nooka/fde-enterprise-ai-capstone) |
-| **Fleet Pulse** | Synthetic EV telemetry lakehouse, fleet analytics dashboard, and local Llama access to read-only analytics. | [Repository](https://github.com/krishna-theja-nooka/vehicle-telemetry-lakehouse) |
-| **Gatehouse** | Reusable MCP tools with role permissions, human-approved ticket creation, rate limits, and audit records. | [Repository](https://github.com/krishna-theja-nooka/secure-mcp-enterprise-toolkit) |
-| **FrameLab** | PyTorch recommendation research and a bounded LangGraph agent that tests training-data weighting changes. | [Repository](https://github.com/krishna-theja-nooka/video-recsys-research-agent) |
-| **LLMOps Observability Platform** | Request tracing, latency and cost metrics, caching, rate limiting, and failure handling. | [Repository](https://github.com/krishna-theja-nooka/LLMOps-Observability-Platform) |
-| **Production RAG** | Document ingestion, hybrid retrieval, grounded responses, and automated evaluation. | [Repository](https://github.com/krishna-theja-nooka/production-rag) |
+Each project has a short recorded demo using synthetic data.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/fde-enterprise-ai-capstone"><img alt="Fleet Intelligence Copilot running" src="https://krishna-theja-nooka.github.io/assets/demos/copilot.webp" width="100%"/></a><br/>
+<strong>Fleet Intelligence Copilot</strong><br/>
+Fleet operations workflow with policy citations, structured analytics, approval gates, and audit trails.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/fde-enterprise-ai-capstone/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/fde-enterprise-ai-capstone">View code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/vehicle-telemetry-lakehouse"><img alt="Fleet Pulse running" src="https://krishna-theja-nooka.github.io/assets/demos/fleet-pulse.webp" width="100%"/></a><br/>
+<strong>Fleet Pulse</strong><br/>
+Synthetic EV telemetry lakehouse, fleet analytics dashboard, and local Llama access to read-only analytics.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/vehicle-telemetry-lakehouse/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/vehicle-telemetry-lakehouse">View code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/secure-mcp-enterprise-toolkit"><img alt="Gatehouse running" src="https://krishna-theja-nooka.github.io/assets/demos/gatehouse.webp" width="100%"/></a><br/>
+<strong>Gatehouse</strong><br/>
+Reusable MCP tools with role permissions, human-approved ticket creation, rate limits, and audit records.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/secure-mcp-enterprise-toolkit/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/secure-mcp-enterprise-toolkit">View code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/video-recsys-research-agent"><img alt="FrameLab running" src="https://krishna-theja-nooka.github.io/assets/demos/framelab-card.webp" width="100%"/></a><br/>
+<strong>FrameLab</strong><br/>
+PyTorch recommendation research and a bounded LangGraph agent that tests training-data weighting changes.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/video-recsys-research-agent/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/video-recsys-research-agent">View code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/LLMOps-Observability-Platform"><img alt="LLMOps Observability Platform running" src="https://krishna-theja-nooka.github.io/assets/demos/llmops-card.webp" width="100%"/></a><br/>
+<strong>LLMOps Observability Platform</strong><br/>
+Request tracing, latency and cost metrics, caching, rate limiting, and failure handling.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/LLMOps-Observability-Platform/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/LLMOps-Observability-Platform">View code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/production-rag"><img alt="Production RAG running" src="https://krishna-theja-nooka.github.io/assets/demos/rag-card.webp" width="100%"/></a><br/>
+<strong>Production RAG</strong><br/>
+Document ingestion, hybrid retrieval, grounded responses, and automated evaluation.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/production-rag/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/production-rag">View code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/enterprise-text-to-sql-agent"><img alt="Enterprise Text-to-SQL running" src="https://krishna-theja-nooka.github.io/assets/demos/sql-card.webp" width="100%"/></a><br/>
+<strong>Enterprise Text-to-SQL</strong><br/>
+Business questions mapped to approved, parameterized queries, with unsafe requests refused.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/enterprise-text-to-sql-agent/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/enterprise-text-to-sql-agent">View code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/genai-evaluation-platform"><img alt="GenAI Evaluation Platform running" src="https://krishna-theja-nooka.github.io/assets/demos/evals-card.webp" width="100%"/></a><br/>
+<strong>GenAI Evaluation Platform</strong><br/>
+Correctness, citation, grounding, and safety scores that gate a release.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/genai-evaluation-platform/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/genai-evaluation-platform">View code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishna-theja-nooka/agentic-customer-support"><img alt="Agentic Customer Support running" src="https://krishna-theja-nooka.github.io/assets/demos/support-card.webp" width="100%"/></a><br/>
+<strong>Agentic Customer Support</strong><br/>
+Bounded support tools, human approval for refunds, and prompt injection rejection.<br/><br/>
+<a href="https://github.com/krishna-theja-nooka/agentic-customer-support/blob/main/assets/demo/demo.mp4">Watch demo</a> · <a href="https://github.com/krishna-theja-nooka/agentic-customer-support">View code</a>
+</td>
+</tr>
+</table>
 
 ## Research and results
 
