@@ -47,9 +47,12 @@ Tools across my development workflow and portfolio. Each project documents its o
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=flat-square)
 
-**AI platforms**
+**AI platforms & coding assistants**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-111827?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-334155?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-B75C40?style=flat-square&logo=claude&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white)
 ![Meta Llama](https://img.shields.io/badge/Meta%20Llama-0467DF?style=flat-square&logo=meta&logoColor=white)
 
